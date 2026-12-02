@@ -1,0 +1,71 @@
+*{
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+
+body{
+    margin: 0;
+}
+
+.buttons{
+    position: fixed;
+    top: 10px;
+    left: 10px;
+}
+
+.container{
+    background: lightblue;
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.container.dark{
+    background: #79939c;
+}
+
+.box{
+    background: lightslategray;
+    width: 100px;
+    height: 100px;
+
+    animation: spin 5s infinite linear;
+    animation-play-state: paused;
+}
+
+.box.dark{
+    background: #4e5863;
+}
+
+.box.spin{
+    animation-play-state: running;
+}
+
+@keyframes spin {
+    0% {
+        rotate: 0;
+    }
+    100% {
+        rotate: 360deg;
+    }
+}
+
+.chair {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 200px;
+    opacity: 0;
+}
+
+.chair.reveal{
+    opacity: 1;
+}
+
+.draggable {
+    cursor: grab;
+}
